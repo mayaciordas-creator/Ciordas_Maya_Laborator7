@@ -7,9 +7,9 @@
     Shell.FlyoutBehavior="Disabled"
     Title="Ciordas_Maya_Laborator7">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <TabBar>
+        <ShellContent Title="Shopping Lists" ContentTemplate="{DataTemplate local:MainPage}" />
+        <ShellContent Title="About" ContentTemplate="{DataTemplate local:AboutPage}" />
+    </TabBar>
 
 </Shell>
